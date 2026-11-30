@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:09:22Z",
+  "generated_at": "2026-11-30T09:51:42Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
@@ -8,7 +8,7 @@
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
       "snapshot_date": "2026-11-30",
-      "fetched_at": "2026-11-30T01:09:15.201741Z",
+      "fetched_at": "2026-11-30T09:51:35.744922Z",
       "members": [
         {
           "id": "67d5bb413385dfdc68a03fa5",
@@ -98,7 +98,7 @@
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
       "snapshot_date": "2026-11-30",
-      "fetched_at": "2026-11-30T01:09:15.201741Z",
+      "fetched_at": "2026-11-30T09:51:35.744922Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
@@ -184,7 +184,7 @@
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
       "snapshot_date": "2026-11-30",
-      "fetched_at": "2026-11-30T01:09:15.201741Z",
+      "fetched_at": "2026-11-30T09:51:35.744922Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -274,19 +274,23 @@
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
       "snapshot_date": "2026-11-30",
-      "fetched_at": "2026-11-30T01:09:15.201741Z",
+      "fetched_at": "2026-11-30T09:51:35.744922Z",
       "members": [
         {
           "id": "5e4029d4068d3a11713667de",
           "name": "天凉好个秋#33444"
         },
         {
-          "id": "677df27352cc2c42cd1d1b72",
-          "name": "怩秋之梦#21574"
+          "id": "67d94113dbc0a67c22b05400",
+          "name": "gzt2025#69645"
         },
         {
-          "id": "61386713df8032132a79fccb",
-          "name": "思灵#51090"
+          "id": "65956a4e332a6989e1c0a357",
+          "name": "张烫麻辣亮#84935"
+        },
+        {
+          "id": "677df27352cc2c42cd1d1b72",
+          "name": "怩秋之梦#21574"
         },
         {
           "id": "60721f7328eb17132dd77566",
@@ -315,18 +319,6 @@
         {
           "id": "6122f4a99a34d51328e2bf35",
           "name": "不起名不行吗#10837"
-        },
-        {
-          "id": "65956a4e332a6989e1c0a357",
-          "name": "张烫麻辣亮#84935"
-        },
-        {
-          "id": "5e26bb7cc927fa1eaf2d7099",
-          "name": "月亮之上#86402"
-        },
-        {
-          "id": "6805fc5573e08ceb9c99e7f7",
-          "name": "雾青丝#39731"
         },
         {
           "id": "6a7f42d85eebdd68365ba045",
@@ -364,7 +356,7 @@
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
       "snapshot_date": "2026-11-30",
-      "fetched_at": "2026-11-30T01:09:15.201741Z",
+      "fetched_at": "2026-11-30T09:51:35.744922Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
