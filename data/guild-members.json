@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T01:09:20Z",
+  "generated_at": "2026-12-01T17:23:07Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
@@ -8,19 +8,15 @@
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
       "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T01:09:14.367833Z",
+      "fetched_at": "2026-12-01T17:23:00.534421Z",
       "members": [
         {
-          "id": "67d5bb413385dfdc68a03fa5",
-          "name": "重生变成蓝海绵被狠狠蹂躏#22631"
-        },
-        {
           "id": "693ed9b774a10413800247c2",
-          "name": "Yumaru#4c7a1f1f"
+          "name": "BiziKilleBo#4b3e0e9d"
         },
         {
           "id": "65bfbc85e755b271319edd5a",
-          "name": "N1-SB#8c7f6a4a"
+          "name": "BiziKilleBo#3d0e8b1c"
         },
         {
           "id": "5e20a744c128d47f3c2caad7",
@@ -43,6 +39,10 @@
           "name": "Dreambig#70036"
         },
         {
+          "id": "67d5bb413385dfdc68a03fa5",
+          "name": "重生变成蓝海绵被狠狠蹂躏#22631"
+        },
+        {
           "id": "659c3e2ee54e0360bb858e59",
           "name": "潘小闲#78923"
         },
@@ -63,10 +63,6 @@
           "name": "大欧皇彪子#65035"
         },
         {
-          "id": "659ad7ca9a4618db4b24358f",
-          "name": "秦始皇#47810"
-        },
-        {
           "id": "67c454ab88345df3bd464db8",
           "name": "Kong#53748"
         },
@@ -75,20 +71,20 @@
           "name": "阿尔茨海默症大王#23089"
         },
         {
-          "id": "606cfed064a6c9132ddeb510",
-          "name": "秦飘渺#76568"
-        },
-        {
           "id": "6797949200f07ce7aad955d3",
           "name": "山月知我心底事#71074"
+        },
+        {
+          "id": "6a70c835a0a958eef2d84146",
+          "name": "凯尔希#65839"
         },
         {
           "id": "625e120908c63312f0955d45",
           "name": "兽性大发小白兔#94789"
         },
         {
-          "id": "6a70c835a0a958eef2d84146",
-          "name": "凯尔希#65839"
+          "id": "692d91c0bf91ac66c00eccf3",
+          "name": "天才呀#40183"
         }
       ]
     },
@@ -98,7 +94,7 @@
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
       "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T01:09:14.367833Z",
+      "fetched_at": "2026-12-01T17:23:00.534421Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
@@ -129,6 +125,10 @@
           "name": "默默仔#50611"
         },
         {
+          "id": "5e48eaa3eadae011718c135b",
+          "name": "苹果橘子大西瓜#31630"
+        },
+        {
           "id": "692b9abe5655b052d3de49b0",
           "name": "中老年#20712"
         },
@@ -139,10 +139,6 @@
         {
           "id": "621ca86ee2c32c12f607b817",
           "name": "天刀笑剑钝#51635"
-        },
-        {
-          "id": "5e48eaa3eadae011718c135b",
-          "name": "苹果橘子大西瓜#31630"
         },
         {
           "id": "692aee30085d95edd040cd69",
@@ -184,7 +180,7 @@
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
       "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T01:09:14.367833Z",
+      "fetched_at": "2026-12-01T17:23:00.534421Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -274,7 +270,7 @@
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
       "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T01:09:14.367833Z",
+      "fetched_at": "2026-12-01T17:23:00.534421Z",
       "members": [
         {
           "id": "5e4029d4068d3a11713667de",
@@ -297,20 +293,16 @@
           "name": "Yeona#16224"
         },
         {
-          "id": "620b4995245f6e12f3cd1b53",
-          "name": "Penny L#39430"
-        },
-        {
           "id": "5eb693952d9e80123ae02639",
           "name": "Shan*_*FOX#42418"
         },
         {
-          "id": "5f700930031a301329a11eee",
-          "name": "yiyi11494#13953"
+          "id": "620b4995245f6e12f3cd1b53",
+          "name": "Penny L#39430"
         },
         {
-          "id": "69b94d6f0e001ce3f8df7efa",
-          "name": "Klein#10782"
+          "id": "5f700930031a301329a11eee",
+          "name": "yiyi11494#13953"
         },
         {
           "id": "663ba9bf44dc9ac80776a27a",
@@ -364,7 +356,7 @@
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
       "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T01:09:14.367833Z",
+      "fetched_at": "2026-12-01T17:23:00.534421Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
@@ -441,10 +433,6 @@
         {
           "id": "6520d939c137c65c60ef3ebb",
           "name": "周周周#84120"
-        },
-        {
-          "id": "692d91c0bf91ac66c00eccf3",
-          "name": "天才呀#40183"
         }
       ]
     }
