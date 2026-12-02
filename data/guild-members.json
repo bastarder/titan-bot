@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T17:23:07Z",
+  "generated_at": "2026-12-02T01:09:22Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
       "name": "糖果派",
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
-      "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T17:23:00.534421Z",
+      "snapshot_date": "2026-12-02",
+      "fetched_at": "2026-12-02T01:09:16.164783Z",
       "members": [
         {
           "id": "693ed9b774a10413800247c2",
@@ -93,8 +93,8 @@
       "name": "hustle",
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
-      "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T17:23:00.534421Z",
+      "snapshot_date": "2026-12-02",
+      "fetched_at": "2026-12-02T01:09:16.164783Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
@@ -179,8 +179,8 @@
       "name": "哈哈一笑",
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
-      "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T17:23:00.534421Z",
+      "snapshot_date": "2026-12-02",
+      "fetched_at": "2026-12-02T01:09:16.164783Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -269,8 +269,8 @@
       "name": "希尔锐斯",
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
-      "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T17:23:00.534421Z",
+      "snapshot_date": "2026-12-02",
+      "fetched_at": "2026-12-02T01:09:16.164783Z",
       "members": [
         {
           "id": "5e4029d4068d3a11713667de",
@@ -355,8 +355,8 @@
       "name": "白金瀚",
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
-      "snapshot_date": "2026-12-01",
-      "fetched_at": "2026-12-01T17:23:00.534421Z",
+      "snapshot_date": "2026-12-02",
+      "fetched_at": "2026-12-02T01:09:16.164783Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
