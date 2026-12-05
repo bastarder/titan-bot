@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T01:09:20Z",
+  "generated_at": "2026-12-05T09:02:59Z",
   "dates": [
     "2026-06-12",
     "2026-06-13",
@@ -672,7 +672,7 @@
     },
     "693ed9b774a10413800247c2": {
       "name": "Yumaru#0c7f9f0f",
-      "level": 587,
+      "level": 588,
       "role": "Guildmaster",
       "latest_investment": 82757289760600,
       "latest_date": "2026-12-05",
@@ -13977,7 +13977,7 @@
     },
     "5f80146dc089f11324f94c98": {
       "name": "Miro#6e3d4c1a",
-      "level": 286,
+      "level": 287,
       "role": "Officer",
       "latest_investment": 8166989760600,
       "latest_date": "2026-12-05",
