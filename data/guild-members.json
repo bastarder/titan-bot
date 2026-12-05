@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T01:59:09Z",
+  "generated_at": "2026-12-05T01:09:20Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
       "name": "糖果派",
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
-      "snapshot_date": "2026-12-04",
-      "fetched_at": "2026-12-04T01:59:02.480853Z",
+      "snapshot_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:09:14.180787Z",
       "members": [
         {
           "id": "693ed9b774a10413800247c2",
-          "name": "BiziKilleBo#4b3e0e9d"
+          "name": "Yumaru#0c7f9f0f"
         },
         {
           "id": "65bfbc85e755b271319edd5a",
           "name": "BiziKilleBo#3d0e8b1c"
         },
         {
-          "id": "5e20a744c128d47f3c2caad7",
-          "name": "BiziKilleBo#2c4e6d1a"
-        },
-        {
           "id": "5e27c3c263f9a111791ff51c",
           "name": "雕刻月光ic#59803"
+        },
+        {
+          "id": "5e20a744c128d47f3c2caad7",
+          "name": "BiziKilleBo#2c4e6d1a"
         },
         {
           "id": "64ecb52a96939c091be78a83",
@@ -97,8 +97,8 @@
       "name": "hustle",
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
-      "snapshot_date": "2026-12-04",
-      "fetched_at": "2026-12-04T01:59:02.480853Z",
+      "snapshot_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:09:14.180787Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
@@ -183,8 +183,8 @@
       "name": "哈哈一笑",
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
-      "snapshot_date": "2026-12-04",
-      "fetched_at": "2026-12-04T01:59:02.480853Z",
+      "snapshot_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:09:14.180787Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -227,12 +227,12 @@
           "name": "**Serendip**#91871"
         },
         {
-          "id": "631860b44d16a713016b8c7e",
-          "name": "果汁郎CC冻#16219"
-        },
-        {
           "id": "6a6798b7da603a577bf7026f",
           "name": "Luca#48534"
+        },
+        {
+          "id": "631860b44d16a713016b8c7e",
+          "name": "果汁郎CC冻#16219"
         },
         {
           "id": "5e50f23c8acd25121aebc27b",
@@ -273,8 +273,8 @@
       "name": "希尔锐斯",
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
-      "snapshot_date": "2026-12-04",
-      "fetched_at": "2026-12-04T01:59:02.480853Z",
+      "snapshot_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:09:14.180787Z",
       "members": [
         {
           "id": "5e4029d4068d3a11713667de",
@@ -363,8 +363,8 @@
       "name": "白金瀚",
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
-      "snapshot_date": "2026-12-04",
-      "fetched_at": "2026-12-04T01:59:02.480853Z",
+      "snapshot_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:09:14.180787Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
