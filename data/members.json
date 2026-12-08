@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T01:09:19Z",
+  "generated_at": "2026-12-08T11:51:47Z",
   "dates": [
     "2026-06-12",
     "2026-06-13",
@@ -681,9 +681,9 @@
     },
     "693ed9b774a10413800247c2": {
       "name": "Yumaru#0c7f9f0f",
-      "level": 589,
+      "level": 590,
       "role": "Guildmaster",
-      "latest_investment": 85523489760600,
+      "latest_investment": 88248089760600,
       "latest_date": "2026-12-08",
       "investments": {
         "2026-06-12": 1700827374500,
@@ -865,7 +865,7 @@
         "2026-12-05": 82757289760600,
         "2026-12-06": 82757289760600,
         "2026-12-07": 82757289760600,
-        "2026-12-08": 85523489760600
+        "2026-12-08": 88248089760600
       }
     },
     "67d5bb413385dfdc68a03fa5": {
@@ -10337,7 +10337,7 @@
     },
     "692d91c0bf91ac66c00eccf3": {
       "name": "天才呀#40183",
-      "level": 90,
+      "level": 91,
       "role": "Member",
       "latest_investment": 62738856700,
       "latest_date": "2026-12-08",
@@ -15361,7 +15361,7 @@
     },
     "6173992eecb089132cd9e9d0": {
       "name": "bzzb#14631",
-      "level": 198,
+      "level": 199,
       "role": "Member",
       "latest_investment": 894279760600,
       "latest_date": "2026-12-08",
@@ -17279,7 +17279,7 @@
     },
     "610ea8d3543845133b1ecb39": {
       "name": "脖子开挂了#2a6b2b4c",
-      "level": 291,
+      "level": 292,
       "role": "Member",
       "latest_investment": 5290721760600,
       "latest_date": "2026-12-08",
@@ -17843,7 +17843,7 @@
       "name": "Luca#48534",
       "level": 84,
       "role": "Officer",
-      "latest_investment": 799709760600,
+      "latest_investment": 803209760600,
       "latest_date": "2026-12-08",
       "investments": {
         "2026-10-15": 198333760600,
@@ -17900,12 +17900,12 @@
         "2026-12-05": 782209760600,
         "2026-12-06": 788409760600,
         "2026-12-07": 799709760600,
-        "2026-12-08": 799709760600
+        "2026-12-08": 803209760600
       }
     },
     "6266409dba771812f21d0e01": {
       "name": "大西西#34289",
-      "level": 66,
+      "level": 67,
       "role": "Officer",
       "latest_investment": 65236231200,
       "latest_date": "2026-12-08",
@@ -17977,7 +17977,7 @@
     },
     "5e9a5a783374441226295186": {
       "name": "秋水慢慢#20690",
-      "level": 86,
+      "level": 87,
       "role": "Member",
       "latest_investment": 966232186600,
       "latest_date": "2026-12-08",
@@ -18456,7 +18456,7 @@
     },
     "696fd4e9c6302606a9fcaa9d": {
       "name": "Similu#92063",
-      "level": 34,
+      "level": 35,
       "role": "Member",
       "latest_investment": 2567100,
       "latest_date": "2026-12-08",
