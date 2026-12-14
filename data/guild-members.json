@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T14:26:08Z",
+  "generated_at": "2026-12-14T01:09:21Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
       "name": "糖果派",
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
-      "snapshot_date": "2026-12-13",
-      "fetched_at": "2026-12-13T14:26:00.098801Z",
+      "snapshot_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:09:12.735413Z",
       "members": [
         {
           "id": "693ed9b774a10413800247c2",
@@ -63,12 +63,12 @@
           "name": "大欧皇彪子#65035"
         },
         {
-          "id": "67c454ab88345df3bd464db8",
-          "name": "Kong#53748"
-        },
-        {
           "id": "67cd9edb4af9bd75a86747bc",
           "name": "阿尔茨海默症大王#23089"
+        },
+        {
+          "id": "67c454ab88345df3bd464db8",
+          "name": "Kong#53748"
         },
         {
           "id": "6797949200f07ce7aad955d3",
@@ -97,8 +97,8 @@
       "name": "hustle",
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
-      "snapshot_date": "2026-12-13",
-      "fetched_at": "2026-12-13T14:26:00.098801Z",
+      "snapshot_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:09:12.735413Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
@@ -187,8 +187,8 @@
       "name": "哈哈一笑",
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
-      "snapshot_date": "2026-12-13",
-      "fetched_at": "2026-12-13T14:26:00.098801Z",
+      "snapshot_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:09:12.735413Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -273,8 +273,8 @@
       "name": "希尔锐斯",
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
-      "snapshot_date": "2026-12-13",
-      "fetched_at": "2026-12-13T14:26:00.098801Z",
+      "snapshot_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:09:12.735413Z",
       "members": [
         {
           "id": "5e4029d4068d3a11713667de",
@@ -363,8 +363,8 @@
       "name": "白金瀚",
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
-      "snapshot_date": "2026-12-13",
-      "fetched_at": "2026-12-13T14:26:00.098801Z",
+      "snapshot_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:09:12.735413Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
