@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T01:09:24Z",
+  "generated_at": "2026-12-17T07:17:50Z",
   "dates": [
     "2026-06-12",
     "2026-06-13",
@@ -1284,7 +1284,7 @@
     },
     "65bfbc85e755b271319edd5a": {
       "name": "BiziKilleBo#3d0e8b1c",
-      "level": 592,
+      "level": 593,
       "role": "Officer",
       "latest_investment": 52956289760600,
       "latest_date": "2026-12-17",
@@ -18348,7 +18348,7 @@
     },
     "64e35a4607fe3c5f6f508ae6": {
       "name": "Dafei#73873",
-      "level": 393,
+      "level": 394,
       "role": "Member",
       "latest_investment": 7942389760600,
       "latest_date": "2026-12-17",
@@ -18577,7 +18577,7 @@
       "name": "Luca#48534",
       "level": 84,
       "role": "Officer",
-      "latest_investment": 878509760600,
+      "latest_investment": 888909760600,
       "latest_date": "2026-12-17",
       "investments": {
         "2026-10-15": 198333760600,
@@ -18643,7 +18643,7 @@
         "2026-12-14": 860109760600,
         "2026-12-15": 878509760600,
         "2026-12-16": 878509760600,
-        "2026-12-17": 878509760600
+        "2026-12-17": 888909760600
       }
     },
     "6266409dba771812f21d0e01": {
@@ -18790,7 +18790,7 @@
     },
     "6ad632fc67fa9dda394bf3e3": {
       "name": "小丢羔子#9b5c2e9c",
-      "level": 60,
+      "level": 62,
       "role": "Member",
       "latest_investment": 24000,
       "latest_date": "2026-12-17",
