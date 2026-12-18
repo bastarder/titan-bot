@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:17:50Z",
+  "generated_at": "2026-12-18T01:09:21Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
       "name": "糖果派",
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
-      "snapshot_date": "2026-12-17",
-      "fetched_at": "2026-12-17T07:17:41.972404Z",
+      "snapshot_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:09:14.088747Z",
       "members": [
         {
           "id": "693ed9b774a10413800247c2",
@@ -97,8 +97,8 @@
       "name": "hustle",
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
-      "snapshot_date": "2026-12-17",
-      "fetched_at": "2026-12-17T07:17:41.972404Z",
+      "snapshot_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:09:14.088747Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
@@ -187,8 +187,8 @@
       "name": "哈哈一笑",
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
-      "snapshot_date": "2026-12-17",
-      "fetched_at": "2026-12-17T07:17:41.972404Z",
+      "snapshot_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:09:14.088747Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -243,12 +243,12 @@
           "name": "与世无争#30844"
         },
         {
-          "id": "62d96f5e5268ed12ec1fe02e",
-          "name": "某C#95469"
-        },
-        {
           "id": "678bd7492825800bc64dc323",
           "name": "富可敌国的掌柜#83265"
+        },
+        {
+          "id": "62d96f5e5268ed12ec1fe02e",
+          "name": "某C#95469"
         },
         {
           "id": "5e4cca0d5f11db116e2277fa",
@@ -277,8 +277,8 @@
       "name": "希尔锐斯",
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
-      "snapshot_date": "2026-12-17",
-      "fetched_at": "2026-12-17T07:17:41.972404Z",
+      "snapshot_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:09:14.088747Z",
       "members": [
         {
           "id": "5eb693952d9e80123ae02639",
@@ -341,10 +341,6 @@
           "name": "天打雷劈#91827"
         },
         {
-          "id": "65833d6cb2c267ac4afb1c20",
-          "name": "甜豆小布丁#23077"
-        },
-        {
           "id": "644d23eb33502e61e0bef7d5",
           "name": "傻熊吃傻鱼#89305"
         },
@@ -363,8 +359,8 @@
       "name": "白金瀚",
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
-      "snapshot_date": "2026-12-17",
-      "fetched_at": "2026-12-17T07:17:41.972404Z",
+      "snapshot_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:09:14.088747Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
