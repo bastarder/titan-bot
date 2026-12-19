@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T01:09:32Z",
+  "generated_at": "2026-12-19T06:11:42Z",
   "dates": [
     "2026-06-12",
     "2026-06-13",
@@ -18958,7 +18958,7 @@
     },
     "6ad632fc67fa9dda394bf3e3": {
       "name": "小丢羔子#9b5c2e9c",
-      "level": 64,
+      "level": 65,
       "role": "Member",
       "latest_investment": 24000,
       "latest_date": "2026-12-19",
