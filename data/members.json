@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T01:09:26Z",
+  "generated_at": "2026-12-26T07:16:34Z",
   "dates": [
     "2026-06-12",
     "2026-06-13",
@@ -735,7 +735,7 @@
     },
     "693ed9b774a10413800247c2": {
       "name": "Yumaru#0c7f9f0f",
-      "level": 596,
+      "level": 597,
       "role": "Guildmaster",
       "latest_investment": 120907689760600,
       "latest_date": "2026-12-26",
@@ -1547,7 +1547,7 @@
       "name": "雕刻月光ic#59803",
       "level": 194,
       "role": "Officer",
-      "latest_investment": 17485289760600,
+      "latest_investment": 17785289760600,
       "latest_date": "2026-12-26",
       "investments": {
         "2026-06-12": 2547157374500,
@@ -1747,7 +1747,7 @@
         "2026-12-23": 16985289760600,
         "2026-12-24": 17385289760600,
         "2026-12-25": 17385289760600,
-        "2026-12-26": 17485289760600
+        "2026-12-26": 17785289760600
       }
     },
     "629c804447e76812eed5d508": {
@@ -5235,7 +5235,7 @@
     },
     "676a736bce382af81f72dc1b": {
       "name": "Zio#82433",
-      "level": 274,
+      "level": 276,
       "role": "Officer",
       "latest_investment": 2533732756100,
       "latest_date": "2026-12-26",
@@ -7638,7 +7638,7 @@
     },
     "5e20a744c128d47f3c2caad7": {
       "name": "猫玖j#2c2b2d9c",
-      "level": 486,
+      "level": 487,
       "role": "Officer",
       "latest_investment": 32902497374600,
       "latest_date": "2026-12-26",
@@ -12257,7 +12257,7 @@
     },
     "5e54a861dbca38116e43c409": {
       "name": "beast#1c5f3b1d",
-      "level": 271,
+      "level": 273,
       "role": "Officer",
       "latest_investment": 1926649760600,
       "latest_date": "2026-12-26",
@@ -18851,7 +18851,7 @@
     },
     "625e120908c63312f0955d45": {
       "name": "兽性大发小白兔#94789",
-      "level": 183,
+      "level": 184,
       "role": "Member",
       "latest_investment": 202729760600,
       "latest_date": "2026-12-26",
