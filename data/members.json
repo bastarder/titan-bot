@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T01:09:27Z",
+  "generated_at": "2026-12-28T08:06:17Z",
   "dates": [
     "2026-06-12",
     "2026-06-13",
@@ -4646,7 +4646,7 @@
     },
     "5f85adadda264413232c50a1": {
       "name": "Ryan樂#20630",
-      "level": 388,
+      "level": 389,
       "role": "Member",
       "latest_investment": 5136089760600,
       "latest_date": "2026-12-28",
@@ -7694,9 +7694,9 @@
     },
     "5e20a744c128d47f3c2caad7": {
       "name": "猫玖j#2c2b2d9c",
-      "level": 489,
+      "level": 490,
       "role": "Officer",
-      "latest_investment": 32902497374600,
+      "latest_investment": 41402497374600,
       "latest_date": "2026-12-28",
       "investments": {
         "2026-06-14": 2172663374500,
@@ -7896,7 +7896,7 @@
         "2026-12-25": 32902497374600,
         "2026-12-26": 32902497374600,
         "2026-12-27": 32902497374600,
-        "2026-12-28": 32902497374600
+        "2026-12-28": 41402497374600
       }
     },
     "60209d217c9c741332f62e2f": {
@@ -10204,7 +10204,7 @@
     },
     "5eb693952d9e80123ae02639": {
       "name": "Shan*_*FOX#42418",
-      "level": 63,
+      "level": 64,
       "role": "Member",
       "latest_investment": 93937663400,
       "latest_date": "2026-12-28",
@@ -12337,7 +12337,7 @@
     },
     "5e54a861dbca38116e43c409": {
       "name": "beast#1c5f3b1d",
-      "level": 282,
+      "level": 283,
       "role": "Officer",
       "latest_investment": 1926649760600,
       "latest_date": "2026-12-28",
@@ -18999,7 +18999,7 @@
     },
     "625e120908c63312f0955d45": {
       "name": "兽性大发小白兔#94789",
-      "level": 188,
+      "level": 189,
       "role": "Member",
       "latest_investment": 202729760600,
       "latest_date": "2026-12-28",
