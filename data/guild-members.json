@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T08:19:43Z",
+  "generated_at": "2026-12-30T01:09:25Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
       "name": "糖果派",
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
-      "snapshot_date": "2026-12-29",
-      "fetched_at": "2026-12-29T08:19:36.792031Z",
+      "snapshot_date": "2026-12-30",
+      "fetched_at": "2026-12-30T01:09:18.791097Z",
       "members": [
         {
           "id": "693ed9b774a10413800247c2",
@@ -97,16 +97,12 @@
       "name": "hustle",
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
-      "snapshot_date": "2026-12-29",
-      "fetched_at": "2026-12-29T08:19:36.792031Z",
+      "snapshot_date": "2026-12-30",
+      "fetched_at": "2026-12-30T01:09:18.791097Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
           "name": "AirYang#20446"
-        },
-        {
-          "id": "676aba5f7ef1dd907019aafd",
-          "name": "雨季墨叶#79559"
         },
         {
           "id": "61123eaab1bd11132f6b382a",
@@ -137,14 +133,6 @@
           "name": "Ryan樂#20630"
         },
         {
-          "id": "5f544dd3d1aa8f12a51c668e",
-          "name": "萝莉豹#48871"
-        },
-        {
-          "id": "644a08d653e9be31f261deac",
-          "name": "paul#33147"
-        },
-        {
           "id": "5e68681570ddac121a0f1cf3",
           "name": "夏紫恒#60053"
         },
@@ -155,10 +143,6 @@
         {
           "id": "6395feb7ddb45a13021a2810",
           "name": "鵺鵼呀↗#93571"
-        },
-        {
-          "id": "6ad3abafc9fd3cb6ddf73bc4",
-          "name": "管理员#6d7e4c0f"
         },
         {
           "id": "63ae6b5c6b9afa12f871052a",
@@ -175,8 +159,8 @@
       "name": "哈哈一笑",
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
-      "snapshot_date": "2026-12-29",
-      "fetched_at": "2026-12-29T08:19:36.792031Z",
+      "snapshot_date": "2026-12-30",
+      "fetched_at": "2026-12-30T01:09:18.791097Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -265,8 +249,8 @@
       "name": "希尔锐斯",
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
-      "snapshot_date": "2026-12-29",
-      "fetched_at": "2026-12-29T08:19:36.792031Z",
+      "snapshot_date": "2026-12-30",
+      "fetched_at": "2026-12-30T01:09:18.791097Z",
       "members": [
         {
           "id": "5f700930031a301329a11eee",
@@ -313,12 +297,12 @@
           "name": "Similu#92063"
         },
         {
-          "id": "689dd6ed0bbfc47502305882",
-          "name": "外法天魔#40807"
-        },
-        {
           "id": "6b30ac1d92a714df5b8dee06",
           "name": "Akisa#7f9b6d1a"
+        },
+        {
+          "id": "689dd6ed0bbfc47502305882",
+          "name": "外法天魔#40807"
         },
         {
           "id": "6a58cede7988f0f66d7da469",
@@ -331,8 +315,8 @@
       "name": "白金瀚",
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
-      "snapshot_date": "2026-12-29",
-      "fetched_at": "2026-12-29T08:19:36.792031Z",
+      "snapshot_date": "2026-12-30",
+      "fetched_at": "2026-12-30T01:09:18.791097Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
