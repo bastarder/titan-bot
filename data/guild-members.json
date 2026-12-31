@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:54:30Z",
+  "generated_at": "2026-12-31T01:09:25Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
       "name": "糖果派",
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
-      "snapshot_date": "2026-12-30",
-      "fetched_at": "2026-12-30T07:54:22.538712Z",
+      "snapshot_date": "2026-12-31",
+      "fetched_at": "2026-12-31T01:09:18.399812Z",
       "members": [
         {
           "id": "693ed9b774a10413800247c2",
@@ -97,8 +97,8 @@
       "name": "hustle",
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
-      "snapshot_date": "2026-12-30",
-      "fetched_at": "2026-12-30T07:54:22.538712Z",
+      "snapshot_date": "2026-12-31",
+      "fetched_at": "2026-12-31T01:09:18.399812Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
@@ -107,10 +107,6 @@
         {
           "id": "61123eaab1bd11132f6b382a",
           "name": "小兔兔#31781"
-        },
-        {
-          "id": "66324db4b300953fe1e95849",
-          "name": "托马斯#58719"
         },
         {
           "id": "64c7bd76c7dfb23da37f51ba",
@@ -145,12 +141,28 @@
           "name": "鵺鵼呀↗#93571"
         },
         {
+          "id": "679a06ef047f8bcb60761bf2",
+          "name": "热小热#63252"
+        },
+        {
           "id": "63ae6b5c6b9afa12f871052a",
           "name": "断鬼#86004"
         },
         {
+          "id": "67569840d18f18e50b1aa655",
+          "name": "猫宁小可爱#76095"
+        },
+        {
           "id": "6598eade9c64c43aaf0d811b",
           "name": "融化的雪球#47722"
+        },
+        {
+          "id": "5ebcc496d0e2cc2917178c95",
+          "name": "裤子康康#74419"
+        },
+        {
+          "id": "6122f4a99a34d51328e2bf35",
+          "name": "不起名不行吗#10837"
         },
         {
           "id": "6ad632fc67fa9dda394bf3e3",
@@ -163,8 +175,8 @@
       "name": "哈哈一笑",
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
-      "snapshot_date": "2026-12-30",
-      "fetched_at": "2026-12-30T07:54:22.538712Z",
+      "snapshot_date": "2026-12-31",
+      "fetched_at": "2026-12-31T01:09:18.399812Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -253,8 +265,8 @@
       "name": "希尔锐斯",
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
-      "snapshot_date": "2026-12-30",
-      "fetched_at": "2026-12-30T07:54:22.538712Z",
+      "snapshot_date": "2026-12-31",
+      "fetched_at": "2026-12-31T01:09:18.399812Z",
       "members": [
         {
           "id": "5f700930031a301329a11eee",
@@ -289,20 +301,16 @@
           "name": "绿色鲨鱼#21882"
         },
         {
-          "id": "6122f4a99a34d51328e2bf35",
-          "name": "不起名不行吗#10837"
-        },
-        {
           "id": "62a069ea85c2db12dcaad220",
           "name": "天打雷劈#91827"
         },
         {
-          "id": "696fd4e9c6302606a9fcaa9d",
-          "name": "Similu#92063"
-        },
-        {
           "id": "6b30ac1d92a714df5b8dee06",
           "name": "Akisa#7f9b6d1a"
+        },
+        {
+          "id": "696fd4e9c6302606a9fcaa9d",
+          "name": "Similu#92063"
         },
         {
           "id": "689dd6ed0bbfc47502305882",
@@ -319,8 +327,8 @@
       "name": "白金瀚",
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
-      "snapshot_date": "2026-12-30",
-      "fetched_at": "2026-12-30T07:54:22.538712Z",
+      "snapshot_date": "2026-12-31",
+      "fetched_at": "2026-12-31T01:09:18.399812Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
