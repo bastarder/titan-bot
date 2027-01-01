@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T07:57:06Z",
+  "generated_at": "2027-01-01T01:09:21Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
       "name": "糖果派",
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
-      "snapshot_date": "2026-12-31",
-      "fetched_at": "2026-12-31T07:56:59.237077Z",
+      "snapshot_date": "2027-01-01",
+      "fetched_at": "2027-01-01T01:09:15.542120Z",
       "members": [
         {
           "id": "693ed9b774a10413800247c2",
@@ -97,8 +97,8 @@
       "name": "hustle",
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
-      "snapshot_date": "2026-12-31",
-      "fetched_at": "2026-12-31T07:56:59.237077Z",
+      "snapshot_date": "2027-01-01",
+      "fetched_at": "2027-01-01T01:09:15.542120Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
@@ -175,8 +175,8 @@
       "name": "哈哈一笑",
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
-      "snapshot_date": "2026-12-31",
-      "fetched_at": "2026-12-31T07:56:59.237077Z",
+      "snapshot_date": "2027-01-01",
+      "fetched_at": "2027-01-01T01:09:15.542120Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -265,8 +265,8 @@
       "name": "希尔锐斯",
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
-      "snapshot_date": "2026-12-31",
-      "fetched_at": "2026-12-31T07:56:59.237077Z",
+      "snapshot_date": "2027-01-01",
+      "fetched_at": "2027-01-01T01:09:15.542120Z",
       "members": [
         {
           "id": "5f700930031a301329a11eee",
@@ -305,6 +305,10 @@
           "name": "天打雷劈#91827"
         },
         {
+          "id": "6afbaec23f5dc8dacc69b4ee",
+          "name": "Hyacinth918#8c1e8e7f"
+        },
+        {
           "id": "6b30ac1d92a714df5b8dee06",
           "name": "Akisa#7f9b6d1a"
         },
@@ -327,8 +331,8 @@
       "name": "白金瀚",
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
-      "snapshot_date": "2026-12-31",
-      "fetched_at": "2026-12-31T07:56:59.237077Z",
+      "snapshot_date": "2027-01-01",
+      "fetched_at": "2027-01-01T01:09:15.542120Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
