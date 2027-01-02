@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:18:14Z",
+  "generated_at": "2027-01-02T01:09:41Z",
   "guilds": {
     "tangguopai": {
       "slug": "tangguopai",
       "name": "糖果派",
       "guild_id": "60bb3bd6b7b3871333bbde3c",
       "guild_url": "https://www.titansdb.com/guilds/60bb3bd6b7b3871333bbde3c",
-      "snapshot_date": "2027-01-01",
-      "fetched_at": "2027-01-01T08:18:06.942819Z",
+      "snapshot_date": "2027-01-02",
+      "fetched_at": "2027-01-02T01:09:34.348811Z",
       "members": [
         {
           "id": "693ed9b774a10413800247c2",
@@ -31,6 +31,10 @@
           "name": "解富贵#83818"
         },
         {
+          "id": "610ea8d3543845133b1ecb39",
+          "name": "脖子开挂了#2a6b2b4c"
+        },
+        {
           "id": "5e9a918cb965cc122a4b14fb",
           "name": "天下无敌君不见大王#34824"
         },
@@ -43,16 +47,16 @@
           "name": "重生变成蓝海绵被狠狠蹂躏#22631"
         },
         {
+          "id": "6797949200f07ce7aad955d3",
+          "name": "山月知我心底事#71074"
+        },
+        {
           "id": "659c3e2ee54e0360bb858e59",
           "name": "潘小闲#78923"
         },
         {
           "id": "5e4804b8058acc1170fafab7",
           "name": "kiddo#66854"
-        },
-        {
-          "id": "610ea8d3543845133b1ecb39",
-          "name": "脖子开挂了#2a6b2b4c"
         },
         {
           "id": "5e91f5b901f480122bbfa04e",
@@ -69,10 +73,6 @@
         {
           "id": "6a70c835a0a958eef2d84146",
           "name": "凯尔希#65839"
-        },
-        {
-          "id": "6797949200f07ce7aad955d3",
-          "name": "山月知我心底事#71074"
         },
         {
           "id": "625e120908c63312f0955d45",
@@ -97,8 +97,8 @@
       "name": "hustle",
       "guild_id": "6776515e39261e91c1ab067a",
       "guild_url": "https://www.titansdb.com/guilds/6776515e39261e91c1ab067a",
-      "snapshot_date": "2027-01-01",
-      "fetched_at": "2027-01-01T08:18:06.942819Z",
+      "snapshot_date": "2027-01-02",
+      "fetched_at": "2027-01-02T01:09:34.348811Z",
       "members": [
         {
           "id": "67700a7565449b0e8a0d3e99",
@@ -175,8 +175,8 @@
       "name": "哈哈一笑",
       "guild_id": "5e2dc5cb5334081178683bf5",
       "guild_url": "https://www.titansdb.com/guilds/5e2dc5cb5334081178683bf5",
-      "snapshot_date": "2027-01-01",
-      "fetched_at": "2027-01-01T08:18:06.942819Z",
+      "snapshot_date": "2027-01-02",
+      "fetched_at": "2027-01-02T01:09:34.348811Z",
       "members": [
         {
           "id": "62ecc749ba78a812dfbead6d",
@@ -265,8 +265,8 @@
       "name": "希尔锐斯",
       "guild_id": "6421160c7836d519149fa8c9",
       "guild_url": "https://www.titansdb.com/guilds/6421160c7836d519149fa8c9",
-      "snapshot_date": "2027-01-01",
-      "fetched_at": "2027-01-01T08:18:06.942819Z",
+      "snapshot_date": "2027-01-02",
+      "fetched_at": "2027-01-02T01:09:34.348811Z",
       "members": [
         {
           "id": "5f700930031a301329a11eee",
@@ -331,8 +331,8 @@
       "name": "白金瀚",
       "guild_id": "5f52ba6156ca5512986bd497",
       "guild_url": "https://www.titansdb.com/guilds/5f52ba6156ca5512986bd497",
-      "snapshot_date": "2027-01-01",
-      "fetched_at": "2027-01-01T08:18:06.942819Z",
+      "snapshot_date": "2027-01-02",
+      "fetched_at": "2027-01-02T01:09:34.348811Z",
       "members": [
         {
           "id": "65020028fdf2f830289239ba",
@@ -355,6 +355,10 @@
           "name": "奈斯兔咪兔呦#11202"
         },
         {
+          "id": "64e35a4607fe3c5f6f508ae6",
+          "name": "Dafei#73873"
+        },
+        {
           "id": "65d1cc07870e48ac5f99adcf",
           "name": "Alex#28673"
         },
@@ -369,10 +373,6 @@
         {
           "id": "665afadc6da395683f2793e8",
           "name": "磨刀の老头#10548"
-        },
-        {
-          "id": "64e35a4607fe3c5f6f508ae6",
-          "name": "Dafei#73873"
         },
         {
           "id": "67b58aacc36412ef28a240ad",
